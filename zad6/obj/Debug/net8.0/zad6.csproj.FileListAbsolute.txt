@@ -1,0 +1,14 @@
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\bin\Debug\net8.0\zad6.exe
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\bin\Debug\net8.0\zad6.deps.json
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\bin\Debug\net8.0\zad6.runtimeconfig.json
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\bin\Debug\net8.0\zad6.dll
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\bin\Debug\net8.0\zad6.pdb
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.AssemblyInfoInputs.cache
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.AssemblyInfo.cs
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.dll
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\refint\zad6.dll
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.pdb
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\zad6.genruntimeconfig.cache
+C:\Users\5m\Desktop\zadania 29.10.2025\zad6\zad6\obj\Debug\net8.0\ref\zad6.dll
